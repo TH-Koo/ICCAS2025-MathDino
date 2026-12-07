@@ -1,0 +1,4 @@
+quiz,richtig,falsch,1
+35 __ 37	Welche Nummer sollte ausgefüllt werden?,36,34,1
+Was ist 5 + 3?,8,7,1
+Das ist eine Frucht?,Apfel,Auto,1

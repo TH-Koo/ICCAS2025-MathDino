@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: tables1 Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: tables1
+  m_TableCollectionNameGuidString: 703527509b8e4f04ca10b023148adc8b
+  m_Entries:
+  - m_Id: 112490315776
+    m_Key: PlayButton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 529978753024
+    m_Key: OptionsButton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 596705935360
+    m_Key: ExitButton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 658450284544
+    m_Key: BackButton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 709763399680
+    m_Key: LanguagesLabel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 776201175040
+    m_Key: BGMLabel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 844832571392
+    m_Key: SFXLabel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 890126860288
+    m_Key: AnalysisButton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 320927121940480
+    m_Key: ResumeButton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 320931798589440
+    m_Key: Restart Button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 320933849604096
+    m_Key: Menu Button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 331662062911488
+    m_Key: 'EstimateTimeLabel
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6047451365638144
+    m_Key: Oops
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6047497565896704
+    m_Key: Out Of Time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6047554251915264
+    m_Key: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6485266725470208
+    m_Key: "Score\t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6488742402588672
+    m_Key: Verbal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6488748350111744
+    m_Key: Practical
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6488750480818176
+    m_Key: Arithmetic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6842032829636608
+    m_Key: Logout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7262420891467776
+    m_Key: Total
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7265731564666880
+    m_Key: Mistake notebook
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10737343499214848
+    m_Key: Average
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10739486307778560
+    m_Key: Improvement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13650670799421440
+    m_Key: Accuracy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13650838873571328
+    m_Key: Past
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13650863498330112
+    m_Key: Recent
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 2237667848853651647
+  references:
+    version: 2
+    RefIds:
+    - rid: 2237667848853651647
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1751463776009

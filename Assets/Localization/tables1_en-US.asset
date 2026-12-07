@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: tables1_en-US
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en-US
+  m_SharedData: {fileID: 11400000, guid: 703527509b8e4f04ca10b023148adc8b, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 112490315776
+    m_Localized: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 529978753024
+    m_Localized: Options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 596705935360
+    m_Localized: Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 658450284544
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 709763399680
+    m_Localized: English (US)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 776201175040
+    m_Localized: BGM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 844832571392
+    m_Localized: SFX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 890126860288
+    m_Localized: Analysis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 320927121940480
+    m_Localized: Resume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 320931798589440
+    m_Localized: Restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 320933849604096
+    m_Localized: Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 331662062911488
+    m_Localized: 'Estimate Time : {0}s'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6047451365638144
+    m_Localized: "Oops!\t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6047497565896704
+    m_Localized: Out of time!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6047554251915264
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6485266725470208
+    m_Localized: Score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6488742402588672
+    m_Localized: Verbal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6488748350111744
+    m_Localized: Practical
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6488750480818176
+    m_Localized: Arithmetic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6842032829636608
+    m_Localized: Logout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7262420891467776
+    m_Localized: Total
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7265731564666880
+    m_Localized: Mistake Review
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10737343499214848
+    m_Localized: 'Average
+
+      {0}%'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10739486307778560
+    m_Localized: 'Improvement
+
+      {0}%'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13650670799421440
+    m_Localized: 'Accuracy
+
+      (%)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13650863498330112
+    m_Localized: Recent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13650838873571328
+    m_Localized: Past
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

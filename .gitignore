@@ -1,0 +1,89 @@
+# Unity caches, generated build output, local settings
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+/.utmp/
+/.plastic/
+/.vs/
+/.vscode/
+*.log
+*.sln
+*.slnx
+*.csproj
+*.user
+*.lnk
+*.private.[0-9]*
+*.apk
+*.aab
+
+# App configuration, credentials and generated Firebase files
+google-services*.json
+google-services*.json.meta
+google-services.xml
+google-services.xml.meta
+GoogleService-Info.plist
+GoogleService-Info.plist.meta
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pfx
+/Assets/GeneratedLocalRepo/
+/Assets/GeneratedLocalRepo.meta
+/Assets/StreamingAssets/aa/
+/Assets/StreamingAssets/aa.meta
+/ProjectSettings/AndroidResolverDependencies.xml
+/ProjectSettings/GvhProjectSettings.xml
+
+# SDKs installed locally for this project
+/Assets/Firebase/
+/Assets/Firebase.meta
+/Assets/Editor Default Resources/Firebase/
+/Assets/Editor Default Resources/Firebase.meta
+/Assets/ExternalDependencyManager/
+/Assets/ExternalDependencyManager.meta
+/Assets/GoogleSignIn/
+/Assets/GoogleSignIn.meta
+/Assets/Plugins/iOS/Firebase/
+/Assets/Plugins/iOS/Firebase.meta
+/Assets/Plugins/tvOS/Firebase/
+/Assets/Plugins/tvOS/Firebase.meta
+/Assets/Plugins/Android/Firebase*.androidlib/
+/Assets/Plugins/Android/Firebase*.androidlib.meta
+
+# Source assets restored locally with their original .meta files
+/Assets/Audio/
+/Assets/Audio.meta
+/Assets/Cosmic_Retro_Computer_1_FREE/
+/Assets/Cosmic_Retro_Computer_1_FREE.meta
+/Assets/SciFi Warehouse Kit/
+/Assets/SciFi Warehouse Kit.meta
+/Assets/Supercyan Character Pack Free Sample/
+/Assets/Supercyan Character Pack Free Sample.meta
+/Assets/UI Icons/
+/Assets/UI Icons.meta
+/Assets/_Barking_Dog/
+/Assets/_Barking_Dog.meta
+/Assets/dino_roar.fbx*
+/Assets/dino_roar_fin.fbx*
+/Assets/dino_roar_fin.fbm/
+/Assets/dino_roar_fin.fbm.meta
+/Assets/Pain Gesture.fbx*
+/Assets/Pain Gesture.fbm/
+/Assets/Pain Gesture.fbm.meta
+/Assets/Pain Gesture 1.fbm/
+/Assets/Pain Gesture 1.fbm.meta
+/Assets/player_run_inplace.fbx*
+/Assets/player_sad.fbx*
+/Assets/Running.fbx*
+/Assets/Running_inplace.fbx*
+/Assets/Sad Idle.fbx*
+/Assets/Silly Dancing.fbx*
+/Assets/font/New_Paperlogy-7Bold SDF.asset*
