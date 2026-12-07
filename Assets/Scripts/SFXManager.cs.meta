@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5b50134058e000148954d698e168af72
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - clickSound: {fileID: 8300000, guid: 6bf4a261a4add604b82910135044c8cf, type: 3}
+  - correctSound: {fileID: 8300000, guid: 1e2f01dee0f8c95419d289769eaa6d8f, type: 3}
+  - wrongSound: {fileID: 8300000, guid: f8d3b17a12015f14b882ff3bce068d35, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
