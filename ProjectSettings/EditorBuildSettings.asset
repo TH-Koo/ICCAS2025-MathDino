@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: bfb4c4d0d31362b4aba49bf7ddc34f54
+  - enabled: 1
+    path: Assets/Scenes/GameScene.unity
+    guid: f390189d1d504414f83860e1e3d82081
+  - enabled: 1
+    path: Assets/Scenes/AnalysisScene.unity
+    guid: 9d02c3393ae9b0344992b56a279e4ed5
+  - enabled: 1
+    path: Assets/Scenes/BossGame.unity
+    guid: 5e0a2f4e7d2d4bf4d82a5e69841bc859
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 98872304901f6c94c8685f9d70d62b09, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.localization.settings: {fileID: 11400000, guid: cbdfdbdab3373c64291aa9daf9fd1086, type: 2}
+  m_UseUCBPForAssetBundles: 0
