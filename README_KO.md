@@ -1,101 +1,59 @@
+# 🦖 Math Dino
 
-# 🦖 Math Dino: 디지털 치료용 러닝 액션 게임
+[English](README.md) · [Deutsch](README_DE.md)
 
-**Math Dino**는 난산증(Dyscalculia)을 겪는 6~12세 아동을 위해 설계된
-러닝 액션 기반의 디지털 치료 게임(Digital Therapeutic Game)입니다.
-플레이어는 공룡이 탈출한 연구소에서 주인공 강 산이 되어 퀴즈를 풀며 도망쳐야 합니다.
-게임을 통해 수 개념에 대한 자연스러운 노출과 반복 훈련을 제공함으로써 수학 불안 감소와 인지 기능 향상을 기대합니다.
+**Math Dino**는 발달성 난산증을 겪는 6~12세 아동의 수 개념 연습을 돕기 위해 설계한 러닝 액션 게임 프로토타입입니다. 플레이어는 10살 주인공 강 산이 되어 수학 퀴즈를 풀며 공룡 연구소를 탈출합니다.
 
----
+## 데모 영상과 게임 화면
 
-## 🎯 프로젝트 개요
+[▶ YouTube에서 Math Dino 플레이 영상 보기](https://www.youtube.com/watch?v=sjU8qrGcGCc)
 
-- **플랫폼**: Unity 6000.1.9f1
-- **언어**: C#
-- **지원 언어**: 🇰🇷 한국어, 🇺🇸 영어, 🇩🇪 독일어
-- **대상 연령**: 6~12세 아동
-- **목표**: 난산증 아동의 인지 훈련 및 수리 능력 향상
+<table>
+  <tr>
+    <td align="center">
+      <a href="docs/screenshots/main-menu.png"><img src="docs/screenshots/main-menu.png" width="185" alt="Math Dino 제목과 플레이 및 종료 버튼이 있는 시작 화면"></a><br>
+      <strong>메인 메뉴</strong>
+    </td>
+    <td align="center">
+      <a href="docs/screenshots/running-quiz.png"><img src="docs/screenshots/running-quiz.png" width="158" alt="개수 세기 문제를 풀기 위해 정답 레인으로 달리는 주인공"></a><br>
+      <strong>러닝 퀴즈</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="docs/screenshots/boss-battle.png"><img src="docs/screenshots/boss-battle.png" width="189" alt="수 단어 문제와 두 개의 답 버튼 사이에 서 있는 공룡"></a><br>
+      <strong>공룡 보스전</strong>
+    </td>
+    <td align="center">
+      <a href="docs/screenshots/results-screen.png"><img src="docs/screenshots/results-screen.png" width="166" alt="피드백, 점수, 문제 유형별 정답률을 보여주는 결과 화면"></a><br>
+      <strong>결과와 피드백</strong>
+    </td>
+  </tr>
+</table>
 
----
+## 게임 방식
 
-## 🧠 난산증이란?
+- 연구소를 달리며 정답이 있는 레인으로 이동합니다. 정답을 고르면 제한 시간이 10초 늘어나고, 오답을 고르면 5초 줄어듭니다.
+- 숫자와 수 단어 알아보기, 수량 비교, 기초 연산을 연습합니다.
+- 공룡 보스전에서도 수학 문제를 풀고, 결과 화면과 오답 노트에서 플레이 기록을 돌아볼 수 있습니다.
 
-난산증은 일반적인 지능이나 교육 수준과 무관하게 숫자, 양, 연산 등 수리 개념을 이해하는 데 어려움을 겪는 학습 장애입니다.
+## 이야기
 
-Math Dino에서는 다음 3가지 유형을 중점적으로 다룹니다:
+공룡 박물관 견학 중 길을 잃은 강 산은 수상한 엘리베이터를 타고 비밀 연구소에 들어갑니다. 폭발로 공룡들이 풀려나자, 강 산은 제인 선생님과 함께 수학 문제를 풀며 탈출구를 찾습니다.
 
-1. **어휘적 난산증**: 숫자와 관련된 단어(예: "셋")를 숫자(3)와 연결하지 못함  
-2. **실용적 난산증**: 수량 비교, 양 감각 부족  
-3. **연산 수행 난산증**: 기본적인 덧셈, 뺄셈 등 수행의 어려움
+## 개발 환경
 
----
+| 항목 | 내용 |
+| --- | --- |
+| 엔진 | Unity `6000.1.9f1` |
+| 개발 언어 | C# |
+| 지원 언어 | 한국어, 영어(미국·영국), 독일어 |
+| 게임 씬 | `MainMenu`, `GameScene`, `AnalysisScene`, `BossGame` |
 
-## 🧩 게임 시나리오
+최신 프로토타입에서는 Firebase Authentication과 Cloud Firestore로 로그인, 퀴즈 조회, 결과 저장을 지원합니다. 피드백 생성에는 Gemini를 연동했습니다.
 
-호기심 많은 10살 소년 강 산은 공룡 박물관 견학 중 길을 잃고  
-수상한 엘리베이터를 타고 비밀 연구소로 들어가게 됩니다.  
-그곳에서 폭발로 인해 공룡들이 풀려나고, 강 산은 Jane 선생님과 함께  
-퀴즈를 풀며 도망쳐야 합니다.
+이 저장소에는 Unity 씬, C# 스크립트, 패키지 설정이 포함돼 있습니다. 플레이하려면 Firebase SDK와 개발용 Firebase를 설정하고 [실행 안내](docs/setup.md)에 나열한 외부 에셋을 로컬에 복원하세요. 자동 피드백은 HTTPS 서버를 연결하면 켤 수 있습니다.
 
----
+## 개발자
 
-## 🧪 게임 특징
-
-- 러닝 액션 + 퀴즈 시스템  
-- 정답 시 +10초, 오답 시 -5초 및 진동 제공  
-- 퀴즈는 난산증 유형에 따라 분류되어 출제됨  
-- 언어별 텍스트 파일로 퀴즈 자동 로딩  
-- 반복 학습과 직관적 UI를 통한 자연스러운 수리 학습
-
----
-
-## 📁 폴더 구조 예시
-
-```
-Assets/
-├── Scripts/
-├── StreamingAssets/
-│   ├── quiz_ko.txt
-│   ├── quiz_en.txt
-│   ├── quiz_de.txt
-```
-
----
-
-## ⚙️ 주요 스크립트 요약
-
-| 스크립트 | 설명 |
-|----------|------|
-| `QuizManager.cs` | 퀴즈 출제 및 정답 처리 |
-| `QuizLoader.cs` | 언어 설정에 따라 퀴즈 파일 로딩 |
-| `QuizOptionCollider.cs` | 플레이어 충돌 감지 |
-| `TimeManager.cs` | 시간 증가/감소 및 타이머 UI |
-| `PlayerController.cs` | 캐릭터 이동 및 애니메이션 |
-| `GameManager.cs` | 게임오버 트리거 |
-| `BGMManager.cs` | 씬에 따라 배경음 무작위 재생 |
-| `CameraFollow.cs` | 카메라 추적 |
-| `OptionsController.cs` | 옵션 조절 및 언어 변경 |
-| `PauseManager.cs` | 일시정지 기능 |
-| `QuizData.cs` | 퀴즈 데이터 구조 정의 |
-
----
-
-## 📊 향후 확장 기능
-
-- 유형별 퀴즈 정답률 통계 저장  
-- 난이도 자동 조절  
-- 정답/오답 시 O/X 팝업 UI  
-- 종료 후 학습 결과 요약 화면
-
----
-
-## 💡 제작 의도
-
-Math Dino는 단순한 교육 게임을 넘어,  
-**놀이 기반의 디지털 치료제**로서  
-난산증을 겪는 아동의 수 개념 이해와 자신감 향상을 돕는 것을 목표로 합니다.
-
-## 👤 개발
-
-- 구태환, 인공지능 전공 학부생 (소프트웨어학부)
-- 관심 분야: 인공지능, 컴퓨터 비전, 의료, 자율주행 자동차, 응용 기술
+구태환, 소프트웨어학부 인공지능 전공 학부생.

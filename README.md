@@ -1,109 +1,59 @@
+# 🦖 Math Dino
 
-# 🦖 Math Dino: A Digital Therapeutic Running-Action Game
+[한국어](README_KO.md) · [Deutsch](README_DE.md)
 
-**Math Dino** is a digital therapeutic game designed for children aged 6 to 12 who experience **developmental dyscalculia**.  
-Players take on the role of a curious 10-year-old boy named **San Kang**, who must escape from a dinosaur-infested lab by solving gentle, story-based math quizzes.
+**Math Dino** is a running-action game prototype designed to give children aged 6 to 12 with developmental dyscalculia practice with numbers. Players control San Kang, a curious 10-year-old who solves math quizzes to escape a dinosaur research facility.
 
----
+## Demo and screenshots
 
-## 🎯 Project Overview
+[▶ Watch the Math Dino gameplay demo on YouTube](https://www.youtube.com/watch?v=sjU8qrGcGCc)
 
-- **Engine**: Unity 6000.1.9f1  
-- **Language**: C#  
-- **Localization**: 🇰🇷 Korean, 🇺🇸 English (US/UK), 🇩🇪 German  
-- **Target Age**: Elementary students (6–12 years)  
-- **Therapeutic Focus**: Children with Dyscalculia
+<table>
+  <tr>
+    <td align="center">
+      <a href="docs/screenshots/main-menu.png"><img src="docs/screenshots/main-menu.png" width="185" alt="Math Dino title screen with Play and Exit buttons"></a><br>
+      <strong>Main menu</strong>
+    </td>
+    <td align="center">
+      <a href="docs/screenshots/running-quiz.png"><img src="docs/screenshots/running-quiz.png" width="158" alt="The player runs toward the answer lanes for a counting question"></a><br>
+      <strong>Running quiz</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="docs/screenshots/boss-battle.png"><img src="docs/screenshots/boss-battle.png" width="189" alt="A dinosaur stands beneath a number-word question with two answer buttons"></a><br>
+      <strong>Dinosaur boss battle</strong>
+    </td>
+    <td align="center">
+      <a href="docs/screenshots/results-screen.png"><img src="docs/screenshots/results-screen.png" width="166" alt="The results screen shows feedback, a score, and accuracy by question type"></a><br>
+      <strong>Results and feedback</strong>
+    </td>
+  </tr>
+</table>
 
----
+## Gameplay
 
-## 🧠 What is Dyscalculia?
+- Run through the facility and steer into the lane with the correct answer. A correct answer adds 10 seconds to the timer, and a wrong answer costs 5 seconds.
+- Practice recognizing numbers and number words, comparing quantities, and doing basic arithmetic.
+- Answer math questions in the dinosaur boss battle, then review your results and revisit wrong answers in the mistake notebook.
 
-Dyscalculia is a specific learning disorder that makes it difficult to understand numbers, symbols, and basic arithmetic, regardless of intelligence or schooling.  
-Math Dino addresses the following three types of dyscalculia:
+## Story
 
-1. **Lexical Dyscalculia** – Difficulty recognizing number-related words  
-2. **Practical Dyscalculia** – Difficulty estimating quantities or comparing sizes  
-3. **Arithmetic Dyscalculia** – Difficulty performing basic arithmetic operations
+San Kang gets lost during a school trip to a dinosaur museum. A mysterious elevator takes him to a secret research facility, where an explosion sets the dinosaurs free. San and his teacher, Ms. Jane, solve math puzzles as they look for a way out.
 
----
+## Development
 
-## 🧩 Game Story
+| Item | Details |
+| --- | --- |
+| Engine | Unity `6000.1.9f1` |
+| Language | C# |
+| Localization | Korean, English (US and UK), and German |
+| Game scenes | `MainMenu`, `GameScene`, `AnalysisScene`, and `BossGame` |
 
-San Kang, a curious 10-year-old, gets lost during a field trip to a dinosaur museum.  
-He accidentally enters a mysterious elevator and ends up in a secret research facility full of machines and dinosaur tanks.  
-Suddenly, an explosion sets the dinosaurs free!  
-San and his kind teacher **Ms. Jane** must escape before they get caught — solving math-themed puzzles along the way.
+The current prototype uses Firebase Authentication and Cloud Firestore for sign-in, quizzes, and saved results. It also integrates Gemini to generate feedback.
 
----
+This repository contains the Unity project, including its scenes, C# scripts, and package settings. To run the project, install the Firebase SDK, set up a development Firebase project, and restore the external assets listed in the [setup guide (Korean)](docs/setup.md). Automatic feedback requires an HTTPS endpoint.
 
-## 🧪 Game Features
+## Developer
 
-- **running action gameplay** + math quiz mechanics  
-- **+10 seconds for correct answers**, **–5 seconds and vibration for wrong answers**  
-- Questions are categorized based on **type of dyscalculia**  
-- Language-specific quiz loading via `quiz_xx.txt`  
-- Reinforcement through **repetition and visual interaction**  
-- Future support for **answer tracking and learning analytics**
-
----
-
-## 📁 Project Folder Structure
-
-```
-Assets/
-├── Scripts/
-│   ├── QuizManager.cs
-│   ├── QuizLoader.cs
-│   ├── QuizOptionCollider.cs
-│   ├── TimeManager.cs
-│   ├── PlayerController.cs
-│   ├── GameManager.cs
-│   └── ...
-├── StreamingAssets/
-│   ├── quiz_ko.txt
-│   ├── quiz_en.txt
-│   ├── quiz_de.txt
-```
-
----
-
-## ⚙️ Key Scripts Overview
-
-| Script | Description |
-|--------|-------------|
-| `QuizManager.cs` | Manages quiz activation, judgment, and transitions |
-| `QuizLoader.cs` | Loads quiz data based on selected language |
-| `QuizOptionCollider.cs` | Detects player collision with quiz options |
-| `TimeManager.cs` | Manages game time and updates localized timer UI |
-| `PlayerController.cs` | Controls automatic forward movement of the player |
-| `GameManager.cs` | Handles game-over state and animation |
-| `BGMManager.cs` | Plays background music based on current scene |
-| `CameraFollow.cs` | Keeps camera following the player |
-| `MainMenuManager.cs` | Handles main menu, options, and exit actions |
-| `OptionsController.cs` | Manages sound/language settings and options UI |
-| `PauseManager.cs` | Toggles pause and restart functions |
-| `QuizData.cs` | Structure for storing quiz question, options, and correct answer |
-
----
-
-## 📊 Future Extensions
-
-- Track accuracy by quiz type and difficulty  
-- Adaptive difficulty adjustment  
-- Add O/X popup UI for correct/wrong feedback  
-- End-of-game report screen for learning analytics
-
----
-
-## 💡 Purpose
-
-Math Dino is not just an educational game — it’s designed as a potential **digital therapeutic tool**.  
-It provides math exposure through playful exploration, reduces math anxiety through repetition and friendly visuals,  
-and helps children build confidence and focus through gradual success.
-
----
-
-## 👤 Developer
-
-- Taehwan Koo, undergraduate student majoring AI, School of computer science  
-- Interested in AI, computer vison, medical, autonomus driving cars, applications
+Taehwan Koo, undergraduate student majoring in AI in the School of Computer Science.

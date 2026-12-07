@@ -1,99 +1,59 @@
+# 🦖 Math Dino
 
-# 🦖 Math Dino: Ein digitales therapeutisches Action-Rennspiel
+[English](README.md) · [한국어](README_KO.md)
 
-**Math Dino** ist ein digitales Lernspiel für Kinder im Alter von 6 bis 12 Jahren mit **Rechenschwäche (Dyskalkulie)**.  
-Die Spieler schlüpfen in die Rolle des neugierigen 10-jährigen **San Kang**, der aus einem Dinosaurierlabor entkommen muss, indem er spannende, in die Geschichte eingebettete Mathematikrätsel löst.
+**Math Dino** ist der Prototyp eines Laufspiels, in dem Kinder zwischen 6 und 12 Jahren mit Dyskalkulie ihr Zahlenverständnis üben können. Die Spieler steuern den zehnjährigen San Kang und lösen Matheaufgaben, um aus einem Dinosaurierlabor zu entkommen.
 
----
+## Demo und Screenshots
 
-## 🎯 Projektübersicht
+[▶ Math-Dino-Spieldemo auf YouTube ansehen](https://www.youtube.com/watch?v=sjU8qrGcGCc)
 
-- **Engine**: Unity 6000.1.9f1  
-- **Sprache**: C#  
-- **Sprachunterstützung**: 🇰🇷 Koreanisch, 🇺🇸 Englisch, 🇩🇪 Deutsch  
-- **Zielgruppe**: Grundschüler (6–12 Jahre)  
-- **Therapeutischer Fokus**: Kinder mit Dyskalkulie
+<table>
+  <tr>
+    <td align="center">
+      <a href="docs/screenshots/main-menu.png"><img src="docs/screenshots/main-menu.png" width="185" alt="Startbildschirm von Math Dino mit Schaltflächen zum Spielen und Beenden"></a><br>
+      <strong>Hauptmenü</strong>
+    </td>
+    <td align="center">
+      <a href="docs/screenshots/running-quiz.png"><img src="docs/screenshots/running-quiz.png" width="158" alt="Die Spielfigur läuft bei einer Zählaufgabe auf die Antwortspuren zu"></a><br>
+      <strong>Quiz im Laufspiel</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="docs/screenshots/boss-battle.png"><img src="docs/screenshots/boss-battle.png" width="189" alt="Ein Dinosaurier steht unter einer Frage zu Zahlwörtern mit zwei Antwortmöglichkeiten"></a><br>
+      <strong>Dinosaurierkampf</strong>
+    </td>
+    <td align="center">
+      <a href="docs/screenshots/results-screen.png"><img src="docs/screenshots/results-screen.png" width="166" alt="Die Ergebnisanzeige zeigt Rückmeldung, Punktzahl und richtige Antworten nach Fragetyp"></a><br>
+      <strong>Ergebnisse und Rückmeldung</strong>
+    </td>
+  </tr>
+</table>
 
----
+## Spielablauf
 
-## 🧠 Was ist Dyskalkulie?
+- Laufe durch das Labor und wechsle auf die Spur mit der richtigen Antwort. Eine richtige Antwort bringt 10 Sekunden zusätzliche Zeit, eine falsche kostet 5 Sekunden.
+- Übe, Zahlen und Zahlwörter zu erkennen, Mengen zu vergleichen und einfache Rechenaufgaben zu lösen.
+- Löse Matheaufgaben im Kampf gegen den Dinosaurier. Nach dem Spiel kannst du deine Ergebnisse ansehen und im Fehlerheft falsche Antworten nachschlagen.
 
-Dyskalkulie ist eine spezifische Lernstörung, die das Verstehen von Zahlen, Symbolen und Rechenoperationen erschwert – unabhängig von Intelligenz oder Bildung.
+## Geschichte
 
-**Math Dino** berücksichtigt drei Haupttypen:
+Bei einem Schulausflug verirrt sich San in einem Dinosauriermuseum. Ein rätselhafter Aufzug bringt ihn in ein geheimes Forschungslabor, in dem eine Explosion die Dinosaurier befreit. Auf der Suche nach einem Ausweg löst San gemeinsam mit seiner Lehrerin, Frau Jane, Matheaufgaben.
 
-1. **Lexikalische Dyskalkulie** – Schwierigkeiten beim Erkennen von Zahlwörtern  
-2. **Praktische Dyskalkulie** – Schwierigkeiten beim Abschätzen von Mengen oder Größen  
-3. **Arithmetische Dyskalkulie** – Schwierigkeiten bei Grundrechenarten
+## Entwicklung
 
----
+| Punkt | Details |
+| --- | --- |
+| Engine | Unity `6000.1.9f1` |
+| Programmiersprache | C# |
+| Spielsprachen | Koreanisch, Englisch (USA und Vereinigtes Königreich) und Deutsch |
+| Spielszenen | `MainMenu`, `GameScene`, `AnalysisScene` und `BossGame` |
 
-## 🧩 Spielgeschichte
+Der aktuelle Prototyp verwendet Firebase Authentication und Cloud Firestore für die Anmeldung, das Laden von Quizfragen und das Speichern von Ergebnissen. Für Rückmeldungen bindet er Gemini ein.
 
-San Kang, ein neugieriger Junge, verirrt sich bei einem Museumsbesuch in ein geheimes Dinosaurierlabor.  
-Durch einen Unfall brechen die Dinosaurier aus!  
-Zusammen mit seiner freundlichen Lehrerin **Frau Jane** muss er entkommen – mithilfe von kleinen Matheaufgaben.
+Dieses Repository enthält das Unity-Projekt mit Szenen, C#-Skripten und Paketeinstellungen. Zum Spielen werden das Firebase SDK, ein Firebase-Entwicklungsprojekt und die externen Assets aus der [Einrichtungsanleitung (Koreanisch)](docs/setup.md) benötigt. Automatische Rückmeldungen lassen sich über einen HTTPS-Endpunkt aktivieren.
 
----
+## Entwickler
 
-## 🧪 Spiel-Features
-
-- **Action-Rennspiel mit Quiz-Mechanik**  
-- **+10 Sekunden** bei richtiger Antwort, **–5 Sekunden und Vibration** bei falscher Antwort  
-- Aufgaben basieren auf dem **Typ der Dyskalkulie**  
-- Lokalisierter Quiz-Import via `quiz_xx.txt`  
-- **Wiederholung, visuelles Feedback** und spielerisches Lernen
-
----
-
-## 📁 Projektstruktur
-
-```
-Assets/
-├── Scripts/
-├── StreamingAssets/
-│   ├── quiz_ko.txt
-│   ├── quiz_en.txt
-│   ├── quiz_de.txt
-```
-
----
-
-## ⚙️ Wichtige Skripte
-
-| Skript | Beschreibung |
-|--------|--------------|
-| `QuizManager.cs` | Steuert Quiz-Aktivierung, Bewertung und Übergänge |
-| `QuizLoader.cs` | Lädt Quizdaten abhängig von der Sprache |
-| `QuizOptionCollider.cs` | Erkennt Kollision mit Quiz-Antwortfeldern |
-| `TimeManager.cs` | Verwalten der Spielzeit & Anzeige |
-| `PlayerController.cs` | Bewegung des Spielers nach vorne |
-| `GameManager.cs` | Spielende-Logik & Animation |
-| `BGMManager.cs` | Szenenabhängige Hintergrundmusik |
-| `CameraFollow.cs` | Kamera folgt dem Spieler |
-| `MainMenuManager.cs` | Menüfunktionen und Szenenwechsel |
-| `OptionsController.cs` | Einstellungen für Sprache & Audio |
-| `PauseManager.cs` | Pause & Neustart-Funktion |
-| `QuizData.cs` | Datenstruktur für Quizfragen & Antworten |
-
----
-
-## 📊 Geplante Erweiterungen
-
-- Statistiken nach Fragetyp & Schwierigkeitsgrad  
-- Adaptive Schwierigkeitsanpassung  
-- O/X-Feedback bei richtigen/falschen Antworten  
-- Lernbericht nach Spielende
-
----
-
-## 💡 Zielsetzung
-
-Math Dino ist mehr als ein Lernspiel –  
-es soll als **digitales therapeutisches Werkzeug** Kindern mit Dyskalkulie helfen,  
-durch visuelles, wiederholtes Training Ängste abzubauen und mathematisches Selbstbewusstsein zu entwickeln.
-
-## 👤 Entwickler
-
-- Taehwan Koo, Bachelor-Student im Fachbereich Künstliche Intelligenz, Fakultät für Informatik
-- Interessensgebiete: Künstliche Intelligenz, Computer Vision, Medizin, autonomes Fahren, Anwendungen
+Taehwan Koo, Bachelorstudent im Bereich Künstliche Intelligenz an der Fakultät für Informatik.
